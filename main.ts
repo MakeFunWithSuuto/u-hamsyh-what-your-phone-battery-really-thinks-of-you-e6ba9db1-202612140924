@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const ENTRY_LINE =
-  "Past midnight, you spent 38% of me on a stranger's 5 a.m. routine and budgeted my last 3% for six alarms.";
+  "You spent half my charge scrolling $2M homes, and you're burning my last 3% trying expired promo codes for $2 off.";
 
 function resolveOutputPath(argv: string[]): string {
   return argv[2] ?? "/output/entry.txt";

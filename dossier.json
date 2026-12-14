@@ -1,16 +1,16 @@
 {
   "competition": "u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1",
-  "title": "3% Verdict: 5 a.m. Routine Past Midnight, Six Alarms",
+  "title": "3% Verdict: $2M Homes vs. $2 Expired Promo Codes",
   "entrypoint": "main.ts",
   "runtime": "node22",
   "output_path": "/output/entry.txt",
-  "entry_txt": "Past midnight, you spent 38% of me on a stranger's 5 a.m. routine and budgeted my last 3% for six alarms.",
-  "chars": 105,
-  "bytes": 105,
+  "entry_txt": "You spent half my charge scrolling $2M homes, and you're burning my last 3% trying expired promo codes for $2 off.",
+  "chars": 114,
+  "bytes": 114,
   "words": 21,
   "sentences": 1,
   "deterministic": true,
-  "sha256": "8c7257d6c29223c8a60e42aad5b167d02c682d030a8fe4103b5869ac4959d9fa",
+  "sha256": "ad4aa00251b6127c8f0f8c0216f8e87c76e93720a7c54a301dbc5f36ae8f48d1",
   "functions": [
     "resolveOutputPath",
     "writeEntry"
